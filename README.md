@@ -1,4 +1,4 @@
-En este repositorio se enciuentran:
+En este repositorio se encuentran:
 * Apuntes
 * Resumenes de los apuntes para preparación de examenes realizados con IA
 * Trabajo práctico asesoramiento estrategico
